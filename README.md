@@ -1,7 +1,7 @@
 # Ali Mohammad — Developer Tools | علي محمد
 
-Bilingual GitHub Pages website distributing five developer-tool source ZIP bundles
-and fifteen standalone skill ZIPs at no charge.
+Bilingual GitHub Pages website distributing six developer-tool source ZIP bundles
+and twenty-six standalone skill ZIPs at no charge.
 
 - Arabic downloads: https://hamoshi90.github.io/downloads/
 - English downloads: https://hamoshi90.github.io/en/downloads/
@@ -17,7 +17,7 @@ not contain secret keys, wallet sessions, customer records, non-public project c
 or the publisher's private rights declaration. Do not paste secrets in Issues.
 
 Apache License 2.0 applies to licensable first-party material, with third-party
-copyrights and notices retained. See the LICENSE and NOTICE in each ZIP.
+copyrights and notices retained. See the LICENSE and NOTICE in each ZIP. The new DigitalStore Learned Skills public edition has a separate license notice; the original source did not specify a license. It excludes private settings, production code and internal test evidence.
 
 Publisher: Ali Mohammad (علي محمد)
 Support: https://github.com/hamoshi90/hamoshi90.github.io/issues

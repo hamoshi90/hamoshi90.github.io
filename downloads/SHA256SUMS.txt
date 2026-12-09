@@ -18,3 +18,15 @@ ec64a0932e8dbf83221855de87fa2a2784272c544fe984524d4032c8733cdbfb  skills/v1.0.2/
 cff4aed04819e1a2a50a49bf66d8b82d91332222a3275f575a9d71047b537f95  skills/v1.0.2/performance-load-chaos-testing-1.0.2.zip
 fc650937620c740589c4c59f2c6ae64c26f330291f9b15f8aed8fd5bdf631fe6  skills/v1.0.2/production-monitoring-incident-response-1.0.2.zip
 66db88f997439db5905ddba43103d404b8dd1cf9e2d60f4eb499f6beac2702ea  skills/v1.0.2/reproducible-development-environments-1.0.2.zip
+3e4f9aea797edbf146ceb7628ed523ead1e688b1017d58df40814f0c595097e2  v1.0.0/digitalstore-learned-skills-1.0.0.zip
+64d22960c0d69c5786d413621a1e5a3106622eeaa430157993967e281e1b3954  skills/v1.0.0/cloudflare-safe-worker-release-1.0.0.zip
+2f58fd6b3ac10cb8b51dc47906b2adabc9275c6580f8857c0e8393f6213dc20c  skills/v1.0.0/worker-asset-cache-integrity-1.0.0.zip
+ed71a8448e48745683c316e226e65d70f6a3e6c42620b398d7d48504908c25aa  skills/v1.0.0/financial-proof-and-refund-1.0.0.zip
+88f096713c100a54fc16386ed72924bb1db72eb7ffd0c872bf1da8d5545bfa63  skills/v1.0.0/d1-archive-and-load-safety-1.0.0.zip
+fc9bbe92cb43626a62b1142dd59b10354e474829ccfffdaae8ab3df1a9bdc217  skills/v1.0.0/telegram-miniapp-regression-1.0.0.zip
+e0b231f79c0f3b5eeea9e74f82daaccde44f6a83e4b498ffb4d8d27261e0e97d  skills/v1.0.0/owner-notification-lifecycle-1.0.0.zip
+a7ca4f452459b26105781d21169f54cba5ad2e376fb13f186593a473cea2ad4b  skills/v1.0.0/provider-catalog-and-pricing-1.0.0.zip
+0b6819efbe962a968c107dcd29e8dfd6c810f4e6d2e66fc7381bd73694498779  skills/v1.0.0/webhook-reconciliation-and-retries-1.0.0.zip
+ec47103838c494e31f767b8755c97db8d41eb342dad2ac3a85e78f3a3cadc3d8  skills/v1.0.0/bounded-ai-support-1.0.0.zip
+fdf0e70ef519beb0e0bcf105556123575ac641d6e334ac5f9a1c6e62bab64082  skills/v1.0.0/portable-project-handoff-1.0.0.zip
+517ea63e1138885ec4385a08ebe5086536b22685b3ab6fef9a42557101d76b35  skills/v1.0.0/evidence-driven-regression-audit-1.0.0.zip
